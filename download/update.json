@@ -1,0 +1,55 @@
+{
+ "version": "0.8.0",
+ "sha256": "f3421da37bd2722f614f2d9067c9c5c1bf48d3b3a1af657d8c79e6036e4e187b",
+ "notes": "Files open as just the page, with zoom and fit\nTools and Pages slide in from the edges and fold away\nUpdates download only the parts that changed",
+ "files": [
+  {
+   "path": "fspdf.exe",
+   "sha256": "dfd794546be685bd956a559b48f286f352d879b983f7506e0971b2d97b6978bb",
+   "size": 12611072,
+   "gz": 4903403
+  },
+  {
+   "path": "pdfium.dll",
+   "sha256": "1e87882fd4e480fc1ced12d6fb5c1b39f0d920f00a228832422cc8bbc128cb8f",
+   "size": 7876608,
+   "gz": 3895188
+  },
+  {
+   "path": "WebView2Loader.dll",
+   "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
+   "size": 160880,
+   "gz": 80169
+  },
+  {
+   "path": "ocr.dat",
+   "sha256": "d8145bc731ab0e3b6ff09b819c93ff7808c71f5dfb87de640f67fad4f9d0293e",
+   "size": 10447003,
+   "gz": 8274709
+  },
+  {
+   "path": "viewer/x86/fsview.dll",
+   "sha256": "e1ef531074e1825696117d2eb1d1b4abd7b0637a63bb7c926b8cc812652e4e44",
+   "size": 363008,
+   "gz": 155740
+  },
+  {
+   "path": "viewer/x64/fsview.dll",
+   "sha256": "de524a95b07380bd447586520f96a1da04d5630887609a5d7bfcb009b6c993a9",
+   "size": 315392,
+   "gz": 146611
+  },
+  {
+   "path": "Read me first.txt",
+   "sha256": "827321ba76b89a08941cc0a4f010de55ddfb7e26ac7adba0ab916d8f72ec1e07",
+   "size": 634,
+   "gz": 419
+  },
+  {
+   "path": "screens.dat",
+   "sha256": "74be2fccce08689418a4b8197e3e6a125ab01872b043450fc5996f14d6f3e1a9",
+   "size": 165182,
+   "gz": 50447
+  }
+ ]
+}
