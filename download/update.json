@@ -1,7 +1,7 @@
 {
- "version": "0.9.1",
- "sha256": "73a00e425064ab4b1d307e6f67ea88e576789777d1a320e92b580852b3fb5b92",
- "notes": "The new PDF file icon now shows up in Windows\nFS PDF tells you if Windows picks another default PDF app",
+ "version": "0.9.2",
+ "sha256": "1ecfd21d013f19c48c281b50a23cf39c88e5bf481636a8efd6f984a33cdbdb2b",
+ "notes": "Asks before closing the app when several tabs are open",
  "files": [
   {
    "path": "fspdf.exe",
@@ -41,15 +41,15 @@
   },
   {
    "path": "Read me first.txt",
-   "sha256": "6d734b1503c391d9abed3789e9981c0c41f4737de8d5d707fac62bc76f50e1da",
+   "sha256": "5d045a58b43a8225b8419884448e181544d643aa24f670a1d5571218754dd495",
    "size": 560,
    "gz": 381
   },
   {
    "path": "screens.dat",
-   "sha256": "fc2637cf6e42de0de2d6ed139de6b1f808d62534f42295af8ed0202d340021b8",
-   "size": 256137,
-   "gz": 78022
+   "sha256": "ac12f2671c8eeaf3bffae07c18725a08e18d5cd6b6c8198f79341cf2ad64416d",
+   "size": 257417,
+   "gz": 78522
   }
  ]
 }
