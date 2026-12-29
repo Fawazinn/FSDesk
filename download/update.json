@@ -1,13 +1,13 @@
 {
- "version": "0.9.2",
- "sha256": "1ecfd21d013f19c48c281b50a23cf39c88e5bf481636a8efd6f984a33cdbdb2b",
- "notes": "Asks before closing the app when several tabs are open",
+ "version": "0.10.0",
+ "sha256": "700aef817fe68614069d0a981693fdadc7e6044a0dcfa651a9fbb9f0b0169404",
+ "notes": "New name and logo: FS PDF is now FSDesk\nCreate a PDF from many pictures, with text you can search and copy\nMenus sorted into groups\nSlimmer scroll bars, and menu pictures that move",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "deb23c1ba7339ebc50d3d163d4c54ef18620fd6a9acb814e97c59724581c377e",
-   "size": 13527552,
-   "gz": 5311843
+   "sha256": "ce8778183626f905854b0891cdaeedeb82d5ffbfd4b4849f29a8e7fd1ec02588",
+   "size": 13818368,
+   "gz": 5450325
   },
   {
    "path": "pdfium.dll",
@@ -29,27 +29,27 @@
   },
   {
    "path": "viewer/x86/fsview.dll",
-   "sha256": "e1ef531074e1825696117d2eb1d1b4abd7b0637a63bb7c926b8cc812652e4e44",
+   "sha256": "bc13a69f2f14626f6e7b57a957dd3b3b7135e882f14d2e54adf7aa10c6d4a989",
    "size": 363008,
-   "gz": 155740
+   "gz": 155742
   },
   {
    "path": "viewer/x64/fsview.dll",
-   "sha256": "de524a95b07380bd447586520f96a1da04d5630887609a5d7bfcb009b6c993a9",
+   "sha256": "0e87c69137672100b1c7e7ccd32961827540e1bb67dbc1124693953a0e857d41",
    "size": 315392,
-   "gz": 146611
+   "gz": 146615
   },
   {
    "path": "Read me first.txt",
-   "sha256": "5d045a58b43a8225b8419884448e181544d643aa24f670a1d5571218754dd495",
-   "size": 560,
-   "gz": 381
+   "sha256": "e4b4d7ae6b8f345674d7061875dae82a80331cc594f1fbe927087ee71eec7b78",
+   "size": 561,
+   "gz": 382
   },
   {
    "path": "screens.dat",
-   "sha256": "ac12f2671c8eeaf3bffae07c18725a08e18d5cd6b6c8198f79341cf2ad64416d",
-   "size": 257417,
-   "gz": 78522
+   "sha256": "21a0a0394b8c69dc9176b6cb9748c4788711fd709b41a62d664b8b2821328097",
+   "size": 274948,
+   "gz": 83319
   }
  ]
 }

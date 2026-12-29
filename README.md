@@ -1,5 +1,5 @@
-# FS PDF
+# FSDesk
 
-A light PDF app for Windows 10 and 11 (64-bit), by Fawaz Saleem.
+A light PDF app for Windows 10 and 11 (64-bit), by Fawaz Saleem. It was called FS PDF before version 0.10.
 
-Download `FS-PDF-Setup.exe` from [here](https://github.com/Fawazinn/fs-pdf/raw/main/download/FS-PDF-Setup.exe). It installs for your own Windows account and needs no admin rights. After that, FS PDF updates itself.
+Download the setup file from [here](https://github.com/Fawazinn/fs-pdf/raw/main/download/FS-PDF-Setup.exe). It installs for your own Windows account and needs no admin rights. After that, FSDesk updates itself.
