@@ -1,13 +1,13 @@
 {
- "version": "0.8.2",
- "sha256": "54fd5301b2f9eb8d6dd19c12ac11f3376f9b93a884e9471851ea3180ba55a80a",
- "notes": "Split view: two files side by side\nPages open with a soft fade\nNew About page, and livelier animations\nTemporary files are deleted when you close FS PDF",
+ "version": "0.9.0",
+ "sha256": "4cef4168ff1992c63a1c00c3c2a44a17eefafa6bdce24af2e4e335f19c500c5b",
+ "notes": "Highlight, comment and draw, saved as real PDF comments\nCompare two versions\nPictures to PDF, crop, black out private text\nFind and replace, and one job on many files\nContents and bookmarks, dark pages, full screen\nPrint preview, 2 or 4 pages per sheet, booklet\nFiles open where you stopped reading\nNew icon for PDF files",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "6b7255ae06d671ac2227416806682f2dd8a49fce81e4f4c2a848c3209b33fafd",
-   "size": 12645888,
-   "gz": 4912575
+   "sha256": "f5d8cbc8b0e7d9d4f9771f2ef38de37ad2ad049d11e067733261a32b7430fdac",
+   "size": 13494784,
+   "gz": 5309989
   },
   {
    "path": "pdfium.dll",
@@ -41,15 +41,15 @@
   },
   {
    "path": "Read me first.txt",
-   "sha256": "08d6970ccdff2e75d9b6e3121cd2edc9bef8d44fe886167a59d2ebe1762f0d49",
+   "sha256": "9ba8f56d2057f7853d55c086f3b0692bf176f07dc218562757d9d88e49089870",
    "size": 560,
    "gz": 381
   },
   {
    "path": "screens.dat",
-   "sha256": "062b66a7c4b8e0b2fffb0463ea1240225468ac215d495181f8c2069769690ae7",
-   "size": 192806,
-   "gz": 58269
+   "sha256": "2d959df54c2b4cad4b0c738b208520cdc3eb60b58aa4a38a2c03c817b4b15b60",
+   "size": 255606,
+   "gz": 77834
   }
  ]
 }
