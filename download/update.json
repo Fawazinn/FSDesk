@@ -1,13 +1,13 @@
 {
- "version": "0.9.0",
- "sha256": "4cef4168ff1992c63a1c00c3c2a44a17eefafa6bdce24af2e4e335f19c500c5b",
- "notes": "Highlight, comment and draw, saved as real PDF comments\nCompare two versions\nPictures to PDF, crop, black out private text\nFind and replace, and one job on many files\nContents and bookmarks, dark pages, full screen\nPrint preview, 2 or 4 pages per sheet, booklet\nFiles open where you stopped reading\nNew icon for PDF files",
+ "version": "0.9.1",
+ "sha256": "73a00e425064ab4b1d307e6f67ea88e576789777d1a320e92b580852b3fb5b92",
+ "notes": "The new PDF file icon now shows up in Windows\nFS PDF tells you if Windows picks another default PDF app",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "f5d8cbc8b0e7d9d4f9771f2ef38de37ad2ad049d11e067733261a32b7430fdac",
-   "size": 13494784,
-   "gz": 5309989
+   "sha256": "deb23c1ba7339ebc50d3d163d4c54ef18620fd6a9acb814e97c59724581c377e",
+   "size": 13527552,
+   "gz": 5311843
   },
   {
    "path": "pdfium.dll",
@@ -41,15 +41,15 @@
   },
   {
    "path": "Read me first.txt",
-   "sha256": "9ba8f56d2057f7853d55c086f3b0692bf176f07dc218562757d9d88e49089870",
+   "sha256": "6d734b1503c391d9abed3789e9981c0c41f4737de8d5d707fac62bc76f50e1da",
    "size": 560,
    "gz": 381
   },
   {
    "path": "screens.dat",
-   "sha256": "2d959df54c2b4cad4b0c738b208520cdc3eb60b58aa4a38a2c03c817b4b15b60",
-   "size": 255606,
-   "gz": 77834
+   "sha256": "fc2637cf6e42de0de2d6ed139de6b1f808d62534f42295af8ed0202d340021b8",
+   "size": 256137,
+   "gz": 78022
   }
  ]
 }
