@@ -1,13 +1,13 @@
 {
- "version": "0.8.1",
- "sha256": "77c1015b3f1bab51e6a47cbdfc922cb227d161f22f54bc7e7fc39aecb2ff86be",
- "notes": "What's new opens once after each update\nOCR reads any page, also scans with a stamp or page number on them\nThe profile card drops down from the top\nScroll through many open tabs with the arrows or the mouse wheel",
+ "version": "0.8.2",
+ "sha256": "54fd5301b2f9eb8d6dd19c12ac11f3376f9b93a884e9471851ea3180ba55a80a",
+ "notes": "Split view: two files side by side\nPages open with a soft fade\nNew About page, and livelier animations\nTemporary files are deleted when you close FS PDF",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "417e755e89913fd89e2ec44e8da0bd10d13c56af4a9b1e8e4fe2b392e113b065",
-   "size": 12617216,
-   "gz": 4905206
+   "sha256": "6b7255ae06d671ac2227416806682f2dd8a49fce81e4f4c2a848c3209b33fafd",
+   "size": 12645888,
+   "gz": 4912575
   },
   {
    "path": "pdfium.dll",
@@ -41,15 +41,15 @@
   },
   {
    "path": "Read me first.txt",
-   "sha256": "feb002b81a1f67acdf14fbcec87ed3b525fda99d8a496adb1d5e84485018a862",
+   "sha256": "08d6970ccdff2e75d9b6e3121cd2edc9bef8d44fe886167a59d2ebe1762f0d49",
    "size": 560,
    "gz": 381
   },
   {
    "path": "screens.dat",
-   "sha256": "b909763c8e37ed733c37d5fbe7cb69c778800deeae3522ddf31776e843c38f06",
-   "size": 170097,
-   "gz": 51933
+   "sha256": "062b66a7c4b8e0b2fffb0463ea1240225468ac215d495181f8c2069769690ae7",
+   "size": 192806,
+   "gz": 58269
   }
  ]
 }
