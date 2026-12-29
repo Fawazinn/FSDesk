@@ -1,13 +1,13 @@
 {
- "version": "0.8.0",
- "sha256": "f3421da37bd2722f614f2d9067c9c5c1bf48d3b3a1af657d8c79e6036e4e187b",
- "notes": "Files open as just the page, with zoom and fit\nTools and Pages slide in from the edges and fold away\nUpdates download only the parts that changed",
+ "version": "0.8.1",
+ "sha256": "77c1015b3f1bab51e6a47cbdfc922cb227d161f22f54bc7e7fc39aecb2ff86be",
+ "notes": "What's new opens once after each update\nOCR reads any page, also scans with a stamp or page number on them\nThe profile card drops down from the top\nScroll through many open tabs with the arrows or the mouse wheel",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "dfd794546be685bd956a559b48f286f352d879b983f7506e0971b2d97b6978bb",
-   "size": 12611072,
-   "gz": 4903403
+   "sha256": "417e755e89913fd89e2ec44e8da0bd10d13c56af4a9b1e8e4fe2b392e113b065",
+   "size": 12617216,
+   "gz": 4905206
   },
   {
    "path": "pdfium.dll",
@@ -41,15 +41,15 @@
   },
   {
    "path": "Read me first.txt",
-   "sha256": "827321ba76b89a08941cc0a4f010de55ddfb7e26ac7adba0ab916d8f72ec1e07",
-   "size": 634,
-   "gz": 419
+   "sha256": "feb002b81a1f67acdf14fbcec87ed3b525fda99d8a496adb1d5e84485018a862",
+   "size": 560,
+   "gz": 381
   },
   {
    "path": "screens.dat",
-   "sha256": "74be2fccce08689418a4b8197e3e6a125ab01872b043450fc5996f14d6f3e1a9",
-   "size": 165182,
-   "gz": 50447
+   "sha256": "b909763c8e37ed733c37d5fbe7cb69c778800deeae3522ddf31776e843c38f06",
+   "size": 170097,
+   "gz": 51933
   }
  ]
 }
