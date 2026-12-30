@@ -1,13 +1,13 @@
 {
- "version": "0.10.0",
- "sha256": "700aef817fe68614069d0a981693fdadc7e6044a0dcfa651a9fbb9f0b0169404",
- "notes": "New name and logo: FS PDF is now FSDesk\nCreate a PDF from many pictures, with text you can search and copy\nMenus sorted into groups\nSlimmer scroll bars, and menu pictures that move",
+ "version": "0.11.0",
+ "sha256": "0e157fe7a0567bd3c50aa0ce42191f5db9ca74fb2d5f55181dff4e6f278529eb",
+ "notes": "FS PDF is now FSDesk, with new features:\n\u2022 Photo viewer, editor and picture converter\n\u2022 Copy text from pictures\n\u2022 Screenshots\n\u2022 Find files\n\u2022 Word, Excel and PowerPoint to PDF\n\u2022 Pictures to PDF\n\u2022 Features and Privacy pages in Settings\n\u2022 New file icons for pictures",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "ce8778183626f905854b0891cdaeedeb82d5ffbfd4b4849f29a8e7fd1ec02588",
-   "size": 13818368,
-   "gz": 5450325
+   "sha256": "a5c442bdf42fe10fff0edfcd194b61d61e5178e33fa89321b027e4c338963ec8",
+   "size": 14304256,
+   "gz": 5755910
   },
   {
    "path": "pdfium.dll",
@@ -29,27 +29,27 @@
   },
   {
    "path": "viewer/x86/fsview.dll",
-   "sha256": "bc13a69f2f14626f6e7b57a957dd3b3b7135e882f14d2e54adf7aa10c6d4a989",
+   "sha256": "6f85c2b725212938410e63b25c93ee3ac4980b5b8b50890ed6fba2e0b0dfb5db",
    "size": 363008,
    "gz": 155742
   },
   {
    "path": "viewer/x64/fsview.dll",
-   "sha256": "0e87c69137672100b1c7e7ccd32961827540e1bb67dbc1124693953a0e857d41",
+   "sha256": "61874ae53ea1578fab896bbdfb30aa967eb8003b69ef117d88857bde8a72de1d",
    "size": 315392,
-   "gz": 146615
+   "gz": 146614
   },
   {
    "path": "Read me first.txt",
-   "sha256": "e4b4d7ae6b8f345674d7061875dae82a80331cc594f1fbe927087ee71eec7b78",
-   "size": 561,
-   "gz": 382
+   "sha256": "16bca599ce2a6df56411882015eb3a6f40c542856d0e3c20266d45ae1ce48820",
+   "size": 578,
+   "gz": 392
   },
   {
    "path": "screens.dat",
-   "sha256": "21a0a0394b8c69dc9176b6cb9748c4788711fd709b41a62d664b8b2821328097",
-   "size": 274948,
-   "gz": 83319
+   "sha256": "bb06b431e56debdd588f2f28a8557a8fe1ecac5e05dc246a5a6917008ec441be",
+   "size": 327167,
+   "gz": 99620
   }
  ]
 }
