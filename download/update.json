@@ -1,13 +1,13 @@
 {
- "version": "0.12.0",
- "sha256": "4f9c6bf6516de02bba1120f1bf6217613e6ee1e51d74e0f97c185861be6ccbad",
- "notes": "\u2022 New search page: a label for every kind of file, sort by any column, filters, export to Excel\n\u2022 Quick search: Alt+Space opens a small box in the corner, with results as you type\n\u2022 Search settings: drives, ignored folders, PST and email files\n\u2022 FSDesk can stay by the clock, if you turn it on\n\u2022 Updates install while you work, then one click on Restart",
+ "version": "0.11.1",
+ "sha256": "68424c90c45439219bf689d25ccbe7c5540f73056de9b9ec5c953aad4b11c079",
+ "notes": "\u2022 Tabs show a small icon for the kind of file\n\u2022 Side by side: a picture next to a PDF, or two pictures\n\u2022 Photo editor: a Discard button to cancel your edits\n\u2022 Smaller profile button, in line with the tabs\n\u2022 Set default and Show in folder no longer start another program\n\u2022 New name for the Open with menu",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "09b6699dc17eb4e96b2827501ffb6e1f2eb27640312f6ea8741139b2665f6ec1",
-   "size": 14521344,
-   "gz": 5855326
+   "sha256": "c54774c90b17d8849d9ff5338c94ca2dac5e6e6c8be014c5f7c4a3a6bef08f4f",
+   "size": 14309888,
+   "gz": 5757647
   },
   {
    "path": "pdfium.dll",
@@ -29,27 +29,27 @@
   },
   {
    "path": "viewer/x86/fsview.dll",
-   "sha256": "8c8b7ac4cda13887ed67a77ce8bf685a93fc94b539cc10d9a9fdf6aa1825995b",
+   "sha256": "f0195b4ab6d7ada4d689f6a10b7733a0026a31e40e1bbfd1ffadfbf157002365",
    "size": 363008,
-   "gz": 155741
+   "gz": 155742
   },
   {
    "path": "viewer/x64/fsview.dll",
-   "sha256": "467acb88d1add87b2384a6795b9a35c0c5deb15c494a0443d8d89cfc50fee413",
+   "sha256": "852c15c96155675e1d5f1734cfc591d7adde7cd8a6c899d63be28ad483451e2d",
    "size": 315392,
    "gz": 146613
   },
   {
    "path": "Read me first.txt",
-   "sha256": "66009e8f70b7789b25cdbdd18f4271b2658d59f503717cc3b18fed754f0521bd",
+   "sha256": "c069dc38381bd3d207e019862dac8690e1134f0f1ee5326a55d682c58d0cb100",
    "size": 578,
-   "gz": 390
+   "gz": 392
   },
   {
    "path": "screens.dat",
-   "sha256": "b37143bca424114771c2269e5dbd2f8cf08b4f3d962932dbae3b25834298dc8e",
-   "size": 356417,
-   "gz": 109021
+   "sha256": "fb38b58be9824967769321806adb8cfffe137a064f645bc75a5780202a1130a2",
+   "size": 332159,
+   "gz": 101340
   }
  ]
 }
