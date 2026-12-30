@@ -1,13 +1,13 @@
 {
- "version": "0.11.0",
- "sha256": "0e157fe7a0567bd3c50aa0ce42191f5db9ca74fb2d5f55181dff4e6f278529eb",
- "notes": "FS PDF is now FSDesk, with new features:\n\u2022 Photo viewer, editor and picture converter\n\u2022 Copy text from pictures\n\u2022 Screenshots\n\u2022 Find files\n\u2022 Word, Excel and PowerPoint to PDF\n\u2022 Pictures to PDF\n\u2022 Features and Privacy pages in Settings\n\u2022 New file icons for pictures",
+ "version": "0.11.1",
+ "sha256": "68424c90c45439219bf689d25ccbe7c5540f73056de9b9ec5c953aad4b11c079",
+ "notes": "\u2022 Tabs show a small icon for the kind of file\n\u2022 Side by side: a picture next to a PDF, or two pictures\n\u2022 Photo editor: a Discard button to cancel your edits\n\u2022 Smaller profile button, in line with the tabs\n\u2022 Set default and Show in folder no longer start another program\n\u2022 New name for the Open with menu",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "a5c442bdf42fe10fff0edfcd194b61d61e5178e33fa89321b027e4c338963ec8",
-   "size": 14304256,
-   "gz": 5755910
+   "sha256": "c54774c90b17d8849d9ff5338c94ca2dac5e6e6c8be014c5f7c4a3a6bef08f4f",
+   "size": 14309888,
+   "gz": 5757647
   },
   {
    "path": "pdfium.dll",
@@ -29,27 +29,27 @@
   },
   {
    "path": "viewer/x86/fsview.dll",
-   "sha256": "6f85c2b725212938410e63b25c93ee3ac4980b5b8b50890ed6fba2e0b0dfb5db",
+   "sha256": "f0195b4ab6d7ada4d689f6a10b7733a0026a31e40e1bbfd1ffadfbf157002365",
    "size": 363008,
    "gz": 155742
   },
   {
    "path": "viewer/x64/fsview.dll",
-   "sha256": "61874ae53ea1578fab896bbdfb30aa967eb8003b69ef117d88857bde8a72de1d",
+   "sha256": "852c15c96155675e1d5f1734cfc591d7adde7cd8a6c899d63be28ad483451e2d",
    "size": 315392,
-   "gz": 146614
+   "gz": 146613
   },
   {
    "path": "Read me first.txt",
-   "sha256": "16bca599ce2a6df56411882015eb3a6f40c542856d0e3c20266d45ae1ce48820",
+   "sha256": "c069dc38381bd3d207e019862dac8690e1134f0f1ee5326a55d682c58d0cb100",
    "size": 578,
    "gz": 392
   },
   {
    "path": "screens.dat",
-   "sha256": "bb06b431e56debdd588f2f28a8557a8fe1ecac5e05dc246a5a6917008ec441be",
-   "size": 327167,
-   "gz": 99620
+   "sha256": "fb38b58be9824967769321806adb8cfffe137a064f645bc75a5780202a1130a2",
+   "size": 332159,
+   "gz": 101340
   }
  ]
 }
