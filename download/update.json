@@ -1,13 +1,13 @@
 {
- "version": "0.12.5",
- "sha256": "b0454f2c7c82c37f7f1ca03df285998ff84a45000c5f00040193d2ba65c7f4f3",
- "notes": "Home has two parts: Documents and Search. Recent files shows everything you open, with right-click choices. Split view by dragging a tab. Quick search with Alt+Space. No flicker.",
+ "version": "0.15.0",
+ "sha256": "77ce1a0aea51aa435b74446e7489df66796250c929b65b60c459bb2556a29593",
+ "notes": "New top bar and Start page. Read Excel, Word, PowerPoint and text files inside FSDesk. Search Outlook emails, with filters. Small windows for double-clicked files, smooth zoom, and a hand to move the page.",
  "files": [
   {
    "path": "fspdf.exe",
-   "sha256": "3d6eb4063a3ab24e625d5c6ddf0c73f4026ee7afd2a5d830f7c794fb327bd217",
-   "size": 14547968,
-   "gz": 5863859
+   "sha256": "92138cac819d6447cacae7f9f2d49c8355df77d8e9baad7b91c1e3e9b9f47c0e",
+   "size": 16059392,
+   "gz": 6619822
   },
   {
    "path": "pdfium.dll",
@@ -29,27 +29,27 @@
   },
   {
    "path": "viewer/x86/fsview.dll",
-   "sha256": "b0d098de2b700f1b4c2836314beea7fda1d52d2e94022ab4772b2184d7756798",
+   "sha256": "1b86148d76555b6bbcfc58ea0c08e988a94d285623498034349085e22daaf348",
    "size": 363008,
-   "gz": 155742
+   "gz": 155741
   },
   {
    "path": "viewer/x64/fsview.dll",
-   "sha256": "317c530ad6a20485490b54614c3d989c964a858e96d4c874080976303363f0c7",
+   "sha256": "c1dae01dfd9d25dd9f8a0b5d85bcbac84f64eaefaf07c30e77ecb969459a83ac",
    "size": 315392,
    "gz": 146614
   },
   {
    "path": "Read me first.txt",
-   "sha256": "aa33095376bf9e9616510231cc6c2b0f75d55fd7a364bfe310a33466d4272144",
+   "sha256": "a44d04906d4dfab49d3607c7b1de68cb66cd781a20297333cb409c31f736f35b",
    "size": 578,
    "gz": 391
   },
   {
    "path": "screens.dat",
-   "sha256": "c6b8bd6c96ff37f2b8a4260b53931336dbc11fa5a754c4e04454114281043c79",
-   "size": 381604,
-   "gz": 116572
+   "sha256": "220bb80c5ceb0e62e2aa3058ab7314328dff3f128e82e7b3c648d673dc2b8eee",
+   "size": 576692,
+   "gz": 175086
   }
  ]
 }
